@@ -1,0 +1,184 @@
+{
+  "users": [
+    {
+      "id": "6",
+      "name": "Hassan Ali",
+      "email": "hassan@gmail.com",
+      "role": "Teacher",
+      "status": "Active"
+    },
+    {
+      "id": "7",
+      "name": "Ayesha Khan",
+      "email": "ayesha@gmail.com",
+      "role": "Student",
+      "status": "Active"
+    },
+    {
+      "id": "8",
+      "name": "Usman Tariq",
+      "email": "usman@gmail.com",
+      "role": "Teacher",
+      "status": "Inactive"
+    },
+    {
+      "id": "9",
+      "name": "Sara Ali",
+      "email": "sara.ali@gmail.com",
+      "role": "Student",
+      "status": "Active"
+    },
+    {
+      "id": "10",
+      "name": "Bilal Ahmed",
+      "email": "bilal@gmail.com",
+      "role": "Student",
+      "status": "Active"
+    },
+    {
+      "id": "11",
+      "name": "Zainab Khan",
+      "email": "zainab@gmail.com",
+      "role": "Teacher",
+      "status": "Active"
+    },
+    {
+      "id": "12",
+      "name": "Omar Farooq",
+      "email": "omar@gmail.com",
+      "role": "Student",
+      "status": "Inactive"
+    },
+    {
+      "id": "13",
+      "name": "Sadia Ahmed",
+      "email": "sadia@gmail.com",
+      "role": "Student",
+      "status": "Active"
+    },
+    {
+      "id": "14",
+      "name": "Ibrahim Khan",
+      "email": "ibrahim@gmail.com",
+      "role": "Teacher",
+      "status": "Active"
+    },
+    {
+      "id": "15",
+      "name": "Maria Noor",
+      "email": "maria@gmail.com",
+      "role": "Student",
+      "status": "Active"
+    },
+    {
+      "id": "16",
+      "name": "Ahmed Ali",
+      "email": "ahmed.ali@gmail.com",
+      "role": "Student",
+      "status": "Inactive"
+    },
+    {
+      "id": "17",
+      "name": "Hina Khan",
+      "email": "hina@gmail.com",
+      "role": "Teacher",
+      "status": "Active"
+    },
+    {
+      "id": "18",
+      "name": "Fahad Raza",
+      "email": "fahad@gmail.com",
+      "role": "Student",
+      "status": "Active"
+    },
+    {
+      "id": "19",
+      "name": "Noor Ahmed",
+      "email": "noor@gmail.com",
+      "role": "Teacher",
+      "status": "Inactive"
+    },
+    {
+      "id": "20",
+      "name": "Ammar Khan",
+      "email": "ammar@gmail.com",
+      "role": "Student",
+      "status": "Active"
+    },
+    {
+      "id": "21",
+      "name": "Sarah Noor",
+      "email": "sarah.noor@gmail.com",
+      "role": "Student",
+      "status": "Active"
+    },
+    {
+      "id": "22",
+      "name": "Tariq Ali",
+      "email": "tariq@gmail.com",
+      "role": "Teacher",
+      "status": "Active"
+    },
+    {
+      "id": "23",
+      "name": "Laila Ahmed",
+      "email": "laila@gmail.com",
+      "role": "Student",
+      "status": "Inactive"
+    },
+    {
+      "id": "24",
+      "name": "Hamza Khan",
+      "email": "hamza@gmail.com",
+      "role": "Teacher",
+      "status": "Active"
+    },
+    {
+      "id": "25",
+      "name": "Zoya Raza",
+      "email": "zoya@gmail.com",
+      "role": "Student",
+      "status": "Inactive"
+    },
+    {
+      "id": "a0ac",
+      "name": "Admin",
+      "email": "hesica1044@besaies.com",
+      "role": "User",
+      "status": "Inactive"
+    },
+    {
+      "id": "a833",
+      "name": "Shah Meer",
+      "email": "shahmeermalik259@gmail.com",
+      "role": "User",
+      "status": "Active"
+    }
+  ],
+  "roles": [
+    {
+      "id": 7,
+      "name": "Admin",
+      "description": "fully access",
+      "status": "Inactive"
+    },
+    {
+      "id": 8,
+      "name": "Admin",
+      "description": "fully access",
+      "status": "Active"
+    },
+    {
+      "id": 9,
+      "name": "Student",
+      "description": "Student Role",
+      "status": "Inactive"
+    },
+    {
+      "id": 10,
+      "name": "Admin",
+      "description": "Full Access",
+      "status": "Active"
+    }
+  ]
+}
